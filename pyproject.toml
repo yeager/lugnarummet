@@ -12,3 +12,7 @@ authors = [{name = "Daniel Nylander", email = "daniel@danielnylander.se"}]
 
 [project.scripts]
 lugnarummet = "lugnarummet.main:main"
+
+[tool.setuptools.data-files]
+"share/icons/hicolor/scalable/apps" = ["data/icons/se.danielnylander.lugnarummet.svg"]
+"share/applications" = ["data/se.danielnylander.lugnarummet.desktop"]
