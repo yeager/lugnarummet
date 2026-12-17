@@ -1,0 +1,12 @@
+{
+  "name": "lugnarummet",
+  "version": "0.3.3",
+  "module": "lugnarummet",
+  "python_path": ".",
+  "entry": "lugnarummet.main:main",
+  "icon": "se.danielnylander.lugnarummet",
+  "description": "Sensory regulation and calming strategies for autism and ADHD",
+  "deb_depends": "gir1.2-adw-1, gir1.2-gstreamer-1.0, gir1.2-gtk-4.0, gstreamer1.0-plugins-good, python3 (>= 3.10), python3-gi",
+  "rpm_depends": "gstreamer1, gstreamer1-plugins-good, gtk4, libadwaita, python3 >= 3.10, python3-gobject",
+  "license": "GPL-3.0-or-later"
+}
